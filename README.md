@@ -1,3 +1,3 @@
 <div align="center">
-> "Driven by curiosity. Defined by what I create."
+>"Driven by curiosity. Defined by what I create."
 </div>
